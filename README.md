@@ -1,31 +1,31 @@
-Banking Management System in C++
+🏦 Banking Management System in C++
 
-A console-based Banking Management System developed using C++. This project helps manage basic banking operations using Object-Oriented Programming (OOP) and file handling.
+A simple and efficient Banking Management System developed using C++. This project demonstrates basic banking operations using Object-Oriented Programming (OOP) and file handling.
 
-Features
+🚀 Features
 
 - Create a New Bank Account
 - Display All Bank Accounts
-- Search Account by Account Number
+- Search Account Details
 - Deposit Money
 - Withdraw Money
 - Check Account Balance
 - Close Bank Account
-- Store Account Records Using File Handling
 - Prevent Duplicate Account Numbers
-- Validate Deposit and Withdrawal Amounts
+- Store Account Records Permanently
+- Validate Banking Transactions
 
-Technologies Used
+🛠️ Technologies Used
 
 - C++
 - Object-Oriented Programming (OOP)
 - Classes and Objects
 - Functions
 - File Handling
-- Conditional Statements
-- Loops
+- STL (Vector)
+- Conditional Statements and Loops
 
-Project Structure
+📂 Project Structure
 ```
 Banking-Management-System/
 │
@@ -34,22 +34,21 @@ Banking-Management-System/
 ├── README.md
 └── LICENSE
 ```
+💻 Installation and Execution
 
-How to Run
-
-Step 1: Clone Repository
+1. Clone Repository
 ```
 git clone https://github.com/aasifkhancse/Banking-Management-System.git
 ```
-Step 2: Open Project
+2. Open Project Folder
 ```
 cd Banking-Management-System
 ```
-Step 3: Compile the Program
+3. Compile Source Code
 ```
-g++ main.cpp -o banking
+g++ -std=c++17 main.cpp -o banking
 ```
-Step 4: Run the Program
+4. Run Application
 
 Windows:
 ```
@@ -59,29 +58,40 @@ Linux / macOS:
 ```
 ./banking
 ```
-
-Banking Operations
+📋 Main Menu
 ```
-Option| Operation
-1| Create Account
-2| Display All Accounts
-3| Search Account
-4| Deposit Money
-5| Withdraw Money
-6| Check Balance
-7| Close Account
-8| Exit
+====================================
+       BANKING MANAGEMENT SYSTEM
+====================================
+1. Create Account
+2. Display All Accounts
+3. Search Account
+4. Deposit Money
+5. Withdraw Money
+6. Check Balance
+7. Close Account
+8. Exit
+====================================
+Enter Your Choice:
 ```
 
-File Handling
+📖 Project Description
 
-The application uses "accounts.txt" to store customer account information. Account records remain available after closing and reopening the application.
+This project is designed to manage customer banking information and perform essential banking operations. It uses classes, objects, functions, and file handling to organize and maintain account records.
 
-Project Purpose
+Users can create new accounts, deposit money, withdraw money, search for account details, check balances, and close accounts when the balance is zero.
 
-This project is designed for C++ beginners and college students to understand practical programming concepts and develop problem-solving skills through a real-world banking application.
+The project is useful for students and beginners who want to improve their C++ programming skills through practical implementation.
 
-Author
+🎯 Learning Objectives
+
+- Understand OOP concepts in C++.
+- Learn file handling techniques.
+- Practice classes and objects.
+- Improve logical thinking and problem-solving.
+- Develop a real-world console-based application.
+
+👨‍💻 Author
 
 Aasif Khan
 
@@ -89,6 +99,8 @@ GitHub:
 ```
 https://github.com/aasifkhancse
 ```
-License
+📜 License
 
-This project is licensed under the MIT License.
+This project is available under the MIT License.
+
+⭐ If you find this project useful, please give it a star on GitHub!
